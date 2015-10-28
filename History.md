@@ -1,3 +1,6 @@
+## Why a theme pattern library?
+Reasons for the pattern library
+
 Tag follow: https://themedevp2.wordpress.com/tag/theme-pattern-libary/
 
 ## V1:
