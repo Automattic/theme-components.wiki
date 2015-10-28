@@ -1,3 +1,5 @@
+Tag follow: https://themedevp2.wordpress.com/tag/theme-pattern-libary/
+
 ## V1:
 Release post: https://themedevp2.wordpress.com/2015/07/16/theme-pattern-library-v1-release-type-generator/
 
