@@ -1,1 +1,1 @@
-https://themedevp2.wordpress.com/2015/06/09/theme-types/
+To come.
