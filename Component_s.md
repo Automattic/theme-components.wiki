@@ -1,4 +1,4 @@
-The theme pattern library is based on a componentised version of _s. This was a fork that occurred earlier in 2015. 
+Components is based on a componentised version of _s. This was a fork that occurred earlier in 2015. 
 
 Structure:
 - assets
@@ -14,5 +14,3 @@ components : each component has it’s own folder with the .php and .scss file o
 - languages (as_s)
 - main files as were
 - adds in searchform.php
-
-Find out more here: https://themedevp2.wordpress.com/2015/06/09/component_s/
