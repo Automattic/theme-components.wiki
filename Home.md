@@ -1,1 +1,1 @@
-Welcome to the theme-pattern-library wiki!
+Welcome to the Components wiki!
