@@ -1,1 +1,1 @@
-Welcome to the Components wiki!
+Welcome to the Components wiki – a space we use for documentation that changes a lot. For the basics, please check out the [README.md file](https://github.com/Automattic/theme-components/blob/master/README.md).
