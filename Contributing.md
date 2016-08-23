@@ -1,1 +1,1 @@
-A guide as to how to contribute to the project.
+You can find out how to contribute to the project by reading the [CONTRIBUTING.md file](https://github.com/Automattic/theme-components/blob/master/CONTRIBUTING.md).
