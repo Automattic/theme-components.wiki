@@ -1,1 +1,1 @@
-To come.
+As the development of Components has gone on, it has evolved into having types of themes. These are whole downloads and something which comes from the pattern research done.
