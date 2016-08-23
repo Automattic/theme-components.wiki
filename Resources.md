@@ -1,1 +1,1 @@
-Resources to be filled out
+* [ThemeShaper posts about Components](https://themeshaper.com/tag/components/)
