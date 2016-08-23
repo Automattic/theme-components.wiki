@@ -8,6 +8,6 @@ Currently, Components has five types:
 * **Magazine**: Perfect for those content-heavy sites – an index page of your posts, complete with Jetpack's featured content.
 * **Portfolio**: Highlight work like a pro with a portfolio template and the portfolio custom post type from Jetpack.
 
-Each type contains a `config.txt` [Example](https://github.com/Automattic/theme-components/blob/master/types/blog-classic/blog-classic-config.txt) file with details on what makes that type unique.
+Each type contains a `config.txt` [(Example)](https://github.com/Automattic/theme-components/blob/master/types/blog-classic/blog-classic-config.txt) file with details on what makes that type unique.
 
 Additionally, you can download the "Base" type, which includes no special features and lets you do whatever you'd like.
